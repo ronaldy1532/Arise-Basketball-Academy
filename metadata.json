@@ -1,0 +1,6 @@
+{
+  "name": "Arise Basketball Academy",
+  "description": "Le site officiel de l'Arise Basketball Academy - Former les champions de demain sur et en dehors du terrain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
